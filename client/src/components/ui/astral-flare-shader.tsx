@@ -35,13 +35,13 @@ export const shaders = {
             float noise = fract(sin(dot(uv, vec2(12.9898, 78.233))) * 43758.5453);
             combined_pattern *= (0.8 + noise * 0.2);
             
-            vec3 color1 = vec3(0.1, 0.2, 0.8); // Deep Blue
-            vec3 color2 = vec3(1.0, 0.2, 0.5); // Hot Pink
-            vec3 color3 = vec3(0.9, 0.9, 0.1); // Yellow
+            vec3 color1 = vec3(0.2, 0.3, 0.5); // Muted Blue
+            vec3 color2 = vec3(0.5, 0.25, 0.35); // Muted Purple-Pink
+            vec3 color3 = vec3(0.45, 0.4, 0.15); // Muted Gold
             
-            color = mix(color, color1, combined_pattern);
-            color = mix(color, color2, pow(len, 2.0) * 0.5);
-            color = mix(color, color3, smoothstep(0.95, 1.0, spiral_pattern) * 0.5);
+            color = mix(color, color1, combined_pattern * 0.7);
+            color = mix(color, color2, pow(len, 2.0) * 0.3);
+            color = mix(color, color3, smoothstep(0.95, 1.0, spiral_pattern) * 0.3);
             
             color *= smoothstep(1.5, 0.4, len);
             
