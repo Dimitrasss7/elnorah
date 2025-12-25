@@ -6,11 +6,30 @@ export default {
   theme: {
     extend: {
       borderRadius: {
-        lg: ".5625rem", /* 9px */
-        md: ".375rem", /* 6px */
-        sm: ".1875rem", /* 3px */
+        lg: "var(--radius)",
+        md: "calc(var(--radius) - 2px)",
+        sm: "calc(var(--radius) - 4px)",
+      },
+      fontFamily: {
+        serif: ["Playfair Display", "serif"],
+        display: ["Architects Daughter", "cursive"],
+        sans: ["DM Sans", "sans-serif"],
       },
       colors: {
+        gold: {
+          100: "#F9F1D8",
+          300: "#EAD49B",
+          500: "#D4AF37",
+          700: "#997B1B",
+          900: "#5E4A0D",
+        },
+        cosmos: {
+          100: "#2D2D44",
+          300: "#1A1A2E",
+          500: "#16213E",
+          700: "#0F172A",
+          900: "#020205",
+        },
         // Flat / base colors (regular buttons)
         background: "hsl(var(--background) / <alpha-value>)",
         foreground: "hsl(var(--foreground) / <alpha-value>)",
