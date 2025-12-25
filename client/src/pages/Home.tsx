@@ -50,10 +50,28 @@ export default function Home() {
       <section className="relative min-h-screen flex items-center justify-center px-4 overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background pointer-events-none" />
         
-        {/* Animated Vortex Effect (CSS/SVG) */}
-        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] opacity-20 animate-spin-slow pointer-events-none">
-          <svg viewBox="0 0 100 100" className="w-full h-full fill-current text-primary blur-3xl">
-            <path d="M50 0 L60 40 L100 50 L60 60 L50 100 L40 60 L0 50 L40 40 Z" />
+        {/* Animated Cosmic Vortex */}
+        <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
+          {/* Outer rings - blue/white stars */}
+          <div className="absolute w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/20 animate-pulse-vortex opacity-40" />
+          
+          {/* Mid rings - gold layers */}
+          <div className="absolute w-[700px] h-[700px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/40 animate-pulse-vortex-delayed opacity-50" />
+          <div className="absolute w-[550px] h-[550px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/60 animate-pulse-vortex-delayed-2 opacity-60" />
+          
+          {/* Inner rings - brighter gold */}
+          <div className="absolute w-[380px] h-[380px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/80 animate-pulse-vortex opacity-70 shadow-[0_0_20px_rgba(212,175,55,0.3)]" />
+          <div className="absolute w-[240px] h-[240px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-300/80 animate-pulse-vortex-delayed opacity-80 shadow-[0_0_15px_rgba(212,175,55,0.5)]" />
+          
+          {/* Center glow */}
+          <div className="absolute w-[120px] h-[120px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full bg-gradient-to-br from-gold-300 to-gold-500 animate-pulse-vortex-fast opacity-40 blur-2xl shadow-[0_0_40px_rgba(212,175,55,0.6)]" />
+          
+          {/* Spiral lines */}
+          <svg className="absolute w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 animate-spin-slow opacity-30" viewBox="0 0 200 200">
+            <circle cx="100" cy="100" r="80" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.3" />
+            <circle cx="100" cy="100" r="60" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.4" />
+            <circle cx="100" cy="100" r="40" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.5" />
+            <path d="M100,20 Q150,100 100,180 Q50,100 100,20" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.2" />
           </svg>
         </div>
 
