@@ -52,27 +52,66 @@ export default function Home() {
         
         {/* Animated Cosmic Vortex */}
         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 pointer-events-none">
-          {/* Outer rings - blue/white stars */}
-          <div className="absolute w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/20 animate-pulse-vortex opacity-40" />
+          {/* Perfect concentric circles - outer to inner */}
+          <div className="absolute w-[1000px] h-[1000px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/15 animate-vortex-pull opacity-50" />
+          <div className="absolute w-[850px] h-[850px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/25 animate-vortex-pull-delay-1 opacity-60" />
+          <div className="absolute w-[700px] h-[700px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/40 animate-vortex-pull-delay-2 opacity-65" />
+          <div className="absolute w-[550px] h-[550px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/55 animate-vortex-pull-delay-3 opacity-70" />
+          <div className="absolute w-[400px] h-[400px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/70 animate-vortex-pull-delay-4 opacity-75 shadow-[0_0_25px_rgba(212,175,55,0.4)]" />
+          <div className="absolute w-[250px] h-[250px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-300/80 animate-vortex-pull-delay-5 opacity-85 shadow-[0_0_20px_rgba(212,175,55,0.6)]" />
           
-          {/* Mid rings - gold layers */}
-          <div className="absolute w-[700px] h-[700px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/40 animate-pulse-vortex-delayed opacity-50" />
-          <div className="absolute w-[550px] h-[550px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-500/60 animate-pulse-vortex-delayed-2 opacity-60" />
+          {/* Center core glow - pulsing bright */}
+          <div className="absolute w-[140px] h-[140px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full bg-gradient-radial from-gold-300 via-gold-500 to-transparent animate-vortex-core-pulse opacity-50 blur-xl shadow-[0_0_50px_rgba(212,175,55,0.8)]" />
           
-          {/* Inner rings - brighter gold */}
-          <div className="absolute w-[380px] h-[380px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border-2 border-gold-500/80 animate-pulse-vortex opacity-70 shadow-[0_0_20px_rgba(212,175,55,0.3)]" />
-          <div className="absolute w-[240px] h-[240px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full border border-gold-300/80 animate-pulse-vortex-delayed opacity-80 shadow-[0_0_15px_rgba(212,175,55,0.5)]" />
-          
-          {/* Center glow */}
-          <div className="absolute w-[120px] h-[120px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 rounded-full bg-gradient-to-br from-gold-300 to-gold-500 animate-pulse-vortex-fast opacity-40 blur-2xl shadow-[0_0_40px_rgba(212,175,55,0.6)]" />
-          
-          {/* Spiral lines */}
-          <svg className="absolute w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 animate-spin-slow opacity-30" viewBox="0 0 200 200">
-            <circle cx="100" cy="100" r="80" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.3" />
-            <circle cx="100" cy="100" r="60" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.4" />
-            <circle cx="100" cy="100" r="40" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.5" />
-            <path d="M100,20 Q150,100 100,180 Q50,100 100,20" fill="none" stroke="rgb(212, 175, 55)" strokeWidth="0.5" opacity="0.2" />
+          {/* Lightning bolts - animated energy lines */}
+          <svg className="absolute w-[280px] h-[280px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 animate-vortex-lightning" viewBox="0 0 280 280">
+            {/* Vertical lightning */}
+            <path d="M140,30 L142,60 L138,80 L145,110 L135,140 L142,170 L138,200 L140,250" 
+              fill="none" stroke="rgb(212, 175, 55)" strokeWidth="2" opacity="0.8" 
+              strokeLinecap="round" filter="drop-shadow(0 0 3px rgba(212, 175, 55, 0.8))" />
+            {/* Cross lightning */}
+            <path d="M50,140 L80,138 L110,145 L140,140 L170,145 L200,138 L230,140" 
+              fill="none" stroke="rgb(212, 175, 55)" strokeWidth="2" opacity="0.6" 
+              strokeLinecap="round" filter="drop-shadow(0 0 3px rgba(212, 175, 55, 0.6))" />
+            {/* Diagonal lightning - top-right */}
+            <path d="M100,60 L120,85 L140,110 L155,135 L165,160" 
+              fill="none" stroke="rgb(212, 175, 55)" strokeWidth="1.5" opacity="0.5" 
+              strokeLinecap="round" filter="drop-shadow(0 0 2px rgba(212, 175, 55, 0.5))" />
+            {/* Diagonal lightning - top-left */}
+            <path d="M180,60 L160,85 L140,110 L125,135 L115,160" 
+              fill="none" stroke="rgb(212, 175, 55)" strokeWidth="1.5" opacity="0.5" 
+              strokeLinecap="round" filter="drop-shadow(0 0 2px rgba(212, 175, 55, 0.5))" />
           </svg>
+          
+          {/* Spiral rotation overlay */}
+          <svg className="absolute w-[900px] h-[900px] -translate-x-1/2 -translate-y-1/2 top-0 left-0 animate-vortex-spin opacity-25" viewBox="0 0 200 200">
+            <defs>
+              <linearGradient id="vortexGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stopColor="rgb(212, 175, 55)" stopOpacity="0.6"/>
+                <stop offset="100%" stopColor="rgb(212, 175, 55)" stopOpacity="0"/>
+              </linearGradient>
+            </defs>
+            <path d="M100,20 Q120,50 100,80 Q70,100 100,130 Q140,140 130,180" 
+              fill="none" stroke="url(#vortexGrad)" strokeWidth="1.5" />
+            <path d="M100,20 Q80,50 100,80 Q130,100 100,130 Q60,140 70,180" 
+              fill="none" stroke="url(#vortexGrad)" strokeWidth="1.5" />
+          </svg>
+          
+          {/* Starburst particles - inner energy */}
+          <div className="absolute w-[180px] h-[180px] -translate-x-1/2 -translate-y-1/2 top-0 left-0">
+            {[...Array(8)].map((_, i) => (
+              <div
+                key={i}
+                className="absolute w-[2px] h-[60px] bg-gradient-to-b from-gold-300 to-transparent origin-bottom animate-vortex-pulse-ray"
+                style={{
+                  left: '50%',
+                  top: '50%',
+                  transform: `rotate(${i * 45}deg) translateY(-40px)`,
+                  animationDelay: `${i * 0.1}s`,
+                }}
+              />
+            ))}
+          </div>
         </div>
 
         <div className="relative z-10 text-center max-w-4xl mx-auto">
