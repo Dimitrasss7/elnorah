@@ -12,6 +12,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Quote, Sparkles, Star, ArrowRight } from "lucide-react";
+import { ShaderCanvas, shaders } from "@/components/ui/astral-flare-shader";
 
 import logoImg from "@assets/IMG_4795_1766680566794.JPG";
 
@@ -43,12 +44,18 @@ export default function Home() {
 
   return (
     <div className="min-h-screen relative text-foreground overflow-x-hidden font-sans">
-      <StarryBackground />
       <Navigation />
 
       {/* Hero Section */}
       <section className="relative min-h-screen flex items-center justify-center px-4 overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/20 to-background pointer-events-none" />
+        {/* Shader Background */}
+        <ShaderCanvas 
+          fragmentShader={shaders.ASTRAL_FLARE}
+          className="absolute inset-0"
+          style={{ zIndex: 0 }}
+        />
+        
+        <div className="absolute inset-0 bg-gradient-to-b from-transparent via-background/40 to-background pointer-events-none z-5" />
 
         <div className="relative z-10 text-center max-w-4xl mx-auto">
           <motion.div
