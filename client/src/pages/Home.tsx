@@ -91,7 +91,7 @@ export default function Home() {
 
             <motion.div variants={fadeInUp} className="pt-8">
               <a 
-                href="https://getcourse.ru" 
+                href="https://elnorah.getcourse.ru/kurs" 
                 target="_blank"
                 className="group relative px-8 py-4 bg-transparent overflow-hidden rounded-full border border-primary/50 text-primary transition-all hover:border-primary hover:shadow-[0_0_20px_rgba(212,175,55,0.4)]"
               >
@@ -256,7 +256,7 @@ export default function Home() {
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a 
-              href="https://getcourse.ru"
+              href="https://elnorah.getcourse.ru/kurs"
               target="_blank"
               className="px-8 py-4 bg-primary text-black font-bold tracking-widest uppercase rounded-full hover:bg-primary/90 transition-transform hover:scale-105 active:scale-95 shadow-lg shadow-primary/20"
             >

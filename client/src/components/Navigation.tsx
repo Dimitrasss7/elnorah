@@ -60,7 +60,7 @@ export function Navigation() {
             </a>
           ))}
           <a
-            href="https://getcourse.ru"
+            href="https://elnorah.getcourse.ru/kurs"
             target="_blank"
             rel="noopener noreferrer"
             className="px-6 py-2 rounded-full border border-primary/50 text-primary hover:bg-primary hover:text-black transition-all duration-300 text-sm font-medium tracking-wide uppercase"
@@ -96,7 +96,7 @@ export function Navigation() {
           </a>
         ))}
         <a
-          href="https://getcourse.ru"
+          href="https://elnorah.getcourse.ru/kurs"
           target="_blank"
           rel="noopener noreferrer"
           className="mt-4 px-8 py-3 rounded-full bg-primary text-black font-bold tracking-widest uppercase hover:bg-primary/90 transition-all"
